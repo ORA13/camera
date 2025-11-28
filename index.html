@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>WebRTC Camera Full Project</title>
+  <style>
+    body { background: black; color: white; font-family: sans-serif; }
+    video { border: 1px solid white; margin: 5px; }
+    #controls { display: flex; gap: 10px; margin-top: 10px; }
+  </style>
+</head>
+<body>
+<h2>WebRTC Camera Demo</h2>
+
+<video id="localVideo" autoplay playsinline muted style="width:45%;"></video>
+<video id="remoteVideo" autoplay playsinline style="width:45%;"></video>
+
+<div id="controls">
+  <button id="switchCamera">Switch Camera</button>
+  <button id="startRecording">Start Recording</button>
+  <button id="stopRecording">Stop Recording</button>
+</div>
+
+<script src="sender.js"></script>
+<script src="viewer.js"></script>
+</body>
+</html>
